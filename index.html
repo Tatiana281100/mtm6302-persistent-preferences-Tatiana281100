@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APOD Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-light">
+    <header class="site-header">
+        <div class="logo">
+            APOD<br>
+            Explorer
+        </div>
+
+        <h1 class="site-title">
+            Astronomy Pic <span>of the Day</span>
+        </h1>
+
+        <a href="#preferences-panel" class="dark-mode-btn">
+            Preferences
+        </a>
+    </header>
+
+    <main class="main-content">
+        <section class="apod-card">
+            <div class="search-section">
+                <h2>Search by Date</h2>
+                <div class="search-row">
+                    <div class="date-input">
+                        <input
+                            type="date"
+                            id="date-search"
+                            aria-label="Select an APOD date"
+                        >
+                    </div>
+                    <button type="button" class="search-btn" id="search-btn">
+                        Search
+                    </button>
+                </div>
+            </div>
+
+            <div class="selected-section">
+                <h2>APOD for Selected Day</h2>
+                <div class="apod-info">
+                    <img
+                        src="./Images/Planetas.jpg"
+                        alt="Planets rising beyond a frozen horizon"
+                        class="main-image"
+                        id="main-image"
+                    >
+                    <div class="apod-text">
+                        <h3 id="apod-title">
+                            Twin Horizons
+                        </h3>
+                        <p id="apod-description">
+                            A breathtaking cosmic alignment showcasing two distant planetary
+                            bodies rising beyond a frozen horizon, captured through deep-space
+                            observation technology.
+                        </p>
+                        <button
+                            type="button"
+                            class="favorite-btn"
+                            id="favorite-btn"
+                        >
+                            ★ Add to Favorites
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <aside class="favorites-card">
+            <section
+                class="preferences-panel"
+                id="preferences-panel"
+            >
+                <h2>Preferences</h2>
+                <div class="preference-control">
+                    <label for="theme-select">
+                        Theme
+                    </label>
+                    <select id="theme-select">
+                        <option value="light">
+                            Light
+                        </option>
+                        <option value="dark">
+                            Dark
+                        </option>
+                        <option value="cosmic">
+                            Cosmic
+                        </option>
+                    </select>
+                </div>
+
+                <div class="preference-control">
+                    <label for="list-style-select">
+                        List Style
+                    </label>
+                    <select id="list-style-select">
+                        <option value="expanded">
+                            Expanded
+                        </option>
+                        <option value="compact">
+                            Compact
+                        </option>
+                        <option value="grid">
+                            Grid
+                        </option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="favorites-section">
+                <h2>My Favorites</h2>
+
+                <!-- JavaScript will dynamically create and insert
+                a minimum of five favorite items inside this container. -->
+                <div
+                    id="favorites-list"
+                    class="favorites-list list-expanded"
+                ></div>
+            </section>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-logo">
+            APOD Explorer
+        </div>
+        <div class="footer-copyright">
+            © 2026 APOD Explorer. All rights reserved.
+        </div>
+        <div class="footer-links">
+            <a href="#">
+                About
+            </a>
+            <span>|</span>
+            <a href="#">
+                Contact Us
+            </a>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
